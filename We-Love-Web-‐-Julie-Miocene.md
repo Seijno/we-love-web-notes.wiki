@@ -1,6 +1,5 @@
 # We Love Web Julie Miocene
 _"als je een driehoek kan maken en draaien, kan je alles maken"_
-Weer een nieuwe WLW over CSS HTML
 
 ## Animatie CSS
 

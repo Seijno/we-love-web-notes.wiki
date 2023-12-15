@@ -19,3 +19,8 @@ Als je personen maakt moet je opletten dat je op de goede plekken animaties aanp
 * leert nieuwe dingen
 * skills uitbreiding
 * je hoort bij een creatieve community
+
+## goede bronnen
+* codepen.io/challanges
+* cssbattle.dev
+* 100daysCSS.com

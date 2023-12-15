@@ -14,3 +14,9 @@ Haar codepen: [Julie Miocene codepen](https://codepen.io/miocene)
 gebruik meerdere box shadows om een 3d idee te krijgen qua diepte.
 gebruik frames om dingen te verbergen voor de gebruiker.
 Als je personen maakt moet je opletten dat je op de goede plekken animaties aanpast. (bijv bij armen op de schouder, elle boog, pols )
+
+## voordelen
+* creativiteit
+* leert nieuwe dingen
+* skills uitbreiding
+* je hoort bij een creatieve community

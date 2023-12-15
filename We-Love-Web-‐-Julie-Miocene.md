@@ -1,0 +1,16 @@
+# We Love Web Julie Miocene
+Weer een nieuwe WLW over CSS HTML
+
+## Animatie CSS
+_"als je een driehoek kan maken, kan je alles maken"_
+
+ze gaf aan het begin veel voorbeelden over hoe je animaties kan gebruiken. Daarna gaf ze een tijdlijn over hoe animaties is geworden zoals het vandaag is.
+
+Goed voorbeeld: [responsive house](https://codepen.io/davidkpiano/pen/xLKBpM)
+Haar codepen: [Julie Miocene codepen](https://codepen.io/miocene)
+
+### ideeën
+
+gebruik meerdere box shadows om een 3d idee te krijgen qua diepte.
+gebruik frames om dingen te verbergen voor de gebruiker.
+Als je personen maakt moet je opletten dat je op de goede plekken animaties aanpast. (bijv bij armen op de schouder, elle boog, pols )

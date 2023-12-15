@@ -1,8 +1,8 @@
 # We Love Web Julie Miocene
+_"als je een driehoek kan maken en draaien, kan je alles maken"_
 Weer een nieuwe WLW over CSS HTML
 
 ## Animatie CSS
-_"als je een driehoek kan maken, kan je alles maken"_
 
 ze gaf aan het begin veel voorbeelden over hoe je animaties kan gebruiken. Daarna gaf ze een tijdlijn over hoe animaties is geworden zoals het vandaag is.
 

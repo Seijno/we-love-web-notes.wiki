@@ -42,5 +42,9 @@ focused krijgt aktijd outine behalve met excepties
 ### kleur contrast
 dit hebben we ook al eerder gehad dit gaat over dat test programma met de score van kleur verschil.
 
+###lettergrootte
+ook dit hebben we al in de les gehad, minimaal 16px heel soms 14 en genoeg contrast.
+lijnlengte zit tussen 50 en 75 tekens of 10 woorden.
+
 ### overig
 <dialog>

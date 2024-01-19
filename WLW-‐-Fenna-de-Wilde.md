@@ -27,6 +27,20 @@ focused krijgt aktijd outine behalve met excepties
 * aria-label geeft een blinde een text die je niet ziet.
 * aria-controls houd bij welke status een functie heeft (hamburger menu open of niet)
 * aria-expanded je geeft aan dat het kan worden uitgeklapt of dergelijks
+* aria-model
 * aria-live="off"
-* aria-live="off"
+* aria-live="polite"
+* aria-live="assertive"
+* aria-atomic
+* aria-roldescription
 
+### carousels
+*aria-labelleby="security-title"
+* h2 id=security-title
+* gebruik geen li in je carousel
+
+### kleur contrast
+dit hebben we ook al eerder gehad dit gaat over dat test programma met de score van kleur verschil.
+
+### overig
+<dialog>
